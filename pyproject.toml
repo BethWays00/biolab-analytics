@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0,<76.0", "wheel>=0.41.0,<1.0.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biolab-analytics"
+version = "0.1.0"
+description = "A reproducible Python toolkit for experimental biology data analysis."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.1.0,<3.0.0",
+    "numpy>=1.26.0,<3.0.0",
+    "scipy>=1.11.0,<2.0.0",
+    "statsmodels>=0.14.0,<0.16.0",
+    "matplotlib>=3.8.0,<4.0.0",
+    "seaborn>=0.13.0,<0.14.0",
+    "openpyxl>=3.1.2,<4.0.0",
+    "jinja2>=3.1.2,<4.0.0",
+]
+
+[project.optional-dependencies]
+dashboard = ["streamlit>=1.30.0,<2.0.0"]
+dev = ["pytest>=8.0.0,<9.0.0", "streamlit>=1.30.0,<2.0.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,257 @@
+{
+  "designation": "SYNTHETIC",
+  "disclaimer": "SYNTHETIC DATA ONLY: Generated programmatically for software demonstration and statistical workflow testing. Values are not clinical reference ranges or actual experimental laboratory measurements.",
+  "dataset_version": "1.0.0",
+  "random_seed": 42,
+  "generated_at_utc": "2026-11-26T20:23:11.195215+00:00",
+  "distribution_model": "lower_truncated_normal",
+  "bounding_method": "scipy.stats.truncnorm (lower bound = min_bound, upper bound = +inf)",
+  "parameter_interpretation": "Configured mean and sd values describe the underlying normal distribution prior to lower truncation, not necessarily the exact moments of the resulting truncated distribution.",
+  "correlation_structure": "independent_per_marker (markers are simulated independently and do not reproduce biological inter-marker correlations)",
+  "n_per_group": 10,
+  "total_observations": 60,
+  "experimental_unit": "Simulated independent biological replicate (1 row = 1 simulated animal)",
+  "experimental_groups": [
+    "Normal_Control",
+    "Disease_Model",
+    "Low_Dose",
+    "Medium_Dose",
+    "High_Dose",
+    "Positive_Control"
+  ],
+  "marker_units": {
+    "ALT": "U/L",
+    "AST": "U/L",
+    "ALP": "U/L",
+    "SOD": "U/mg protein",
+    "CAT": "U/mg protein",
+    "GPx": "U/mg protein",
+    "MDA": "nmol/mg protein"
+  },
+  "generation_parameters": {
+    "ALT": {
+      "Normal_Control": {
+        "mean": 34.0,
+        "sd": 5.5,
+        "min_bound": 5.0
+      },
+      "Disease_Model": {
+        "mean": 96.0,
+        "sd": 14.0,
+        "min_bound": 5.0
+      },
+      "Low_Dose": {
+        "mean": 89.0,
+        "sd": 15.0,
+        "min_bound": 5.0
+      },
+      "Medium_Dose": {
+        "mean": 68.0,
+        "sd": 11.0,
+        "min_bound": 5.0
+      },
+      "High_Dose": {
+        "mean": 47.0,
+        "sd": 8.0,
+        "min_bound": 5.0
+      },
+      "Positive_Control": {
+        "mean": 43.0,
+        "sd": 7.5,
+        "min_bound": 5.0
+      }
+    },
+    "AST": {
+      "Normal_Control": {
+        "mean": 72.0,
+        "sd": 10.0,
+        "min_bound": 10.0
+      },
+      "Disease_Model": {
+        "mean": 175.0,
+        "sd": 24.0,
+        "min_bound": 10.0
+      },
+      "Low_Dose": {
+        "mean": 164.0,
+        "sd": 25.0,
+        "min_bound": 10.0
+      },
+      "Medium_Dose": {
+        "mean": 128.0,
+        "sd": 18.0,
+        "min_bound": 10.0
+      },
+      "High_Dose": {
+        "mean": 94.0,
+        "sd": 14.0,
+        "min_bound": 10.0
+      },
+      "Positive_Control": {
+        "mean": 88.0,
+        "sd": 12.0,
+        "min_bound": 10.0
+      }
+    },
+    "ALP": {
+      "Normal_Control": {
+        "mean": 118.0,
+        "sd": 16.0,
+        "min_bound": 15.0
+      },
+      "Disease_Model": {
+        "mean": 248.0,
+        "sd": 32.0,
+        "min_bound": 15.0
+      },
+      "Low_Dose": {
+        "mean": 236.0,
+        "sd": 34.0,
+        "min_bound": 15.0
+      },
+      "Medium_Dose": {
+        "mean": 192.0,
+        "sd": 26.0,
+        "min_bound": 15.0
+      },
+      "High_Dose": {
+        "mean": 148.0,
+        "sd": 20.0,
+        "min_bound": 15.0
+      },
+      "Positive_Control": {
+        "mean": 139.0,
+        "sd": 18.0,
+        "min_bound": 15.0
+      }
+    },
+    "SOD": {
+      "Normal_Control": {
+        "mean": 14.2,
+        "sd": 1.8,
+        "min_bound": 0.5
+      },
+      "Disease_Model": {
+        "mean": 6.4,
+        "sd": 1.4,
+        "min_bound": 0.5
+      },
+      "Low_Dose": {
+        "mean": 7.1,
+        "sd": 1.5,
+        "min_bound": 0.5
+      },
+      "Medium_Dose": {
+        "mean": 9.8,
+        "sd": 1.6,
+        "min_bound": 0.5
+      },
+      "High_Dose": {
+        "mean": 12.3,
+        "sd": 1.7,
+        "min_bound": 0.5
+      },
+      "Positive_Control": {
+        "mean": 13.0,
+        "sd": 1.6,
+        "min_bound": 0.5
+      }
+    },
+    "CAT": {
+      "Normal_Control": {
+        "mean": 48.0,
+        "sd": 6.0,
+        "min_bound": 2.0
+      },
+      "Disease_Model": {
+        "mean": 22.0,
+        "sd": 4.8,
+        "min_bound": 2.0
+      },
+      "Low_Dose": {
+        "mean": 24.5,
+        "sd": 5.2,
+        "min_bound": 2.0
+      },
+      "Medium_Dose": {
+        "mean": 33.0,
+        "sd": 5.5,
+        "min_bound": 2.0
+      },
+      "High_Dose": {
+        "mean": 41.5,
+        "sd": 5.8,
+        "min_bound": 2.0
+      },
+      "Positive_Control": {
+        "mean": 44.0,
+        "sd": 5.5,
+        "min_bound": 2.0
+      }
+    },
+    "GPx": {
+      "Normal_Control": {
+        "mean": 18.5,
+        "sd": 2.4,
+        "min_bound": 0.5
+      },
+      "Disease_Model": {
+        "mean": 8.9,
+        "sd": 1.9,
+        "min_bound": 0.5
+      },
+      "Low_Dose": {
+        "mean": 9.6,
+        "sd": 2.1,
+        "min_bound": 0.5
+      },
+      "Medium_Dose": {
+        "mean": 13.2,
+        "sd": 2.2,
+        "min_bound": 0.5
+      },
+      "High_Dose": {
+        "mean": 16.0,
+        "sd": 2.3,
+        "min_bound": 0.5
+      },
+      "Positive_Control": {
+        "mean": 16.9,
+        "sd": 2.1,
+        "min_bound": 0.5
+      }
+    },
+    "MDA": {
+      "Normal_Control": {
+        "mean": 1.8,
+        "sd": 0.35,
+        "min_bound": 0.1
+      },
+      "Disease_Model": {
+        "mean": 5.6,
+        "sd": 0.9,
+        "min_bound": 0.1
+      },
+      "Low_Dose": {
+        "mean": 5.2,
+        "sd": 0.95,
+        "min_bound": 0.1
+      },
+      "Medium_Dose": {
+        "mean": 3.7,
+        "sd": 0.65,
+        "min_bound": 0.1
+      },
+      "High_Dose": {
+        "mean": 2.5,
+        "sd": 0.45,
+        "min_bound": 0.1
+      },
+      "Positive_Control": {
+        "mean": 2.2,
+        "sd": 0.4,
+        "min_bound": 0.1
+      }
+    }
+  }
+}
